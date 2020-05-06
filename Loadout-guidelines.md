@@ -2,11 +2,6 @@
 
 ---
 
-* Contributed loadouts must follow guidelines listed in [[Contribution-guidelines]].
-* Contributed loadouts must list used addons in the header.
-* Contributed loadouts should list the loadout author in the header.
-* Contributed loadouts must not throw errors or in the default mission template. Make sure to check `TMF autotest`.
-
 ## Macros
 
 Contributed loadouts should use the macros specified in [macros.inc](/ARCOMM/arc_misc/blob/master/addons/tmf_loadouts/macros.inc). 
@@ -47,7 +42,10 @@ items[] = {MEDICAL_R};
 **NOTE:** Following macros are available: MEDICAL_R, MEDICAL_CLS and MEDICAL_M
 
 ## Contributing loadouts
-
+* Loadout contributions must follow guidelines listed in [[Contribution-guidelines]].
+* Loadout contributions must list used addons in the header.
+* Loadout contributions should list the loadout author in the header.
+* Loadout contributions must not throw errors or in the default mission template. Make sure to check `TMF autotest`.
 * Loadout contributions must always occur from separate forks and branches, via pull request.
 * Loadout contributions must follow guidelines listed at the top of this page.
 * Loadout contributions must use the provided [example_loadout.hpp](/ARCOMM/arc_misc/blob/master/addons/tmf_loadouts/example_loadout.hpp).
