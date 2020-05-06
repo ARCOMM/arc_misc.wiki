@@ -4,8 +4,6 @@
 
 ## Macros
 
-Contributed loadouts should use the macros specified in [macros.inc](/ARCOMM/arc_misc/blob/master/addons/tmf_loadouts/macros.inc). 
-
 ### LIST macros
 Instead of 
 ```hpp
@@ -42,6 +40,7 @@ items[] = {MEDICAL_R};
 **NOTE:** Following macros are available: MEDICAL_R, MEDICAL_CLS and MEDICAL_M
 
 ## Contributing loadouts
+* Loadout contributions should use the macros listed above as much as possible.
 * Loadout contributions must follow guidelines listed in [[Contribution-guidelines]].
 * Loadout contributions must list used addons in the header.
 * Loadout contributions should list the loadout author in the header.
