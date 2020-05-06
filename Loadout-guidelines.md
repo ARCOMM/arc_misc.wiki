@@ -1,3 +1,7 @@
+[TMF wiki page covering loadouts and assigngear](https://teamonetactical.com/wiki/doku.php?id=tmf:assigngear)
+
+---
+
 * Contributed loadouts must follow guidelines listed in [[Contribution-guidelines]].
 * Contributed loadouts must list used addons in the header.
 * Contributed loadouts should list the loadout author in the header.
