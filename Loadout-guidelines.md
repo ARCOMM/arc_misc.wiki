@@ -46,6 +46,7 @@ items[] = {MEDICAL_R};
 * Loadout contributions must always occur from separate forks and branches, via pull request.
 * Loadout contributions must follow guidelines listed at the top of this page.
 * Loadout contributions must use the provided [example_loadout.hpp](/ARCOMM/arc_misc/blob/master/addons/tmf_loadouts/example_loadout.hpp).
+* Loadout contributions must successfully build using PboProject.
 
 ### Using Gitkraken
 1. Make sure your fork is up to date by right clicking the `master` branch under `upstream` in the `Remote` list and selecting `Fast-forward master to upstream/master`
@@ -77,11 +78,12 @@ class classname {
 	#include "loadouts\classname.hpp"
 };
 ```
-5. In GitKraken there should now appear `n file change in working directory [View change]` at the top right. Press `View change`
-6. Make sure all edited files are listed, then press `Stage all changes`
-7. At the bottom right enter `Added loadout: classname` and optionally add description into the field below. Then press the `Commit changes to n file` button.
-8. At the top press `Push` to upload the changes to github.
-9. You will be prompted with `What remote/branch should "branchname" push to and pull from?` Select `origin` and press `Submit`.
-10. Go to [New pull request](/ARCOMM/arc_misc/compare) on github. Change `compare` to your uploaded branch, you may have to refresh the page. Press `Create pull request`. Enter the same info here as in Stage 7. Press `Create pull request`.
+5. Open up PboProject and Crunch arc_misc. Resolve any resulting errors.
+6. In GitKraken there should now appear `n file change in working directory [View change]` at the top right. Press `View change`
+7. Make sure all edited files are listed, then press `Stage all changes`
+8. At the bottom right enter `Added loadout: classname` and optionally add description into the field below. Then press the `Commit changes to n file` button.
+9. At the top press `Push` to upload the changes to github.
+10. You will be prompted with `What remote/branch should "branchname" push to and pull from?` Select `origin` and press `Submit`.
+11. Go to [New pull request](/ARCOMM/arc_misc/compare) on github. Change `compare` to your uploaded branch, you may have to refresh the page. Press `Create pull request`. Enter the same info here as in Stage 7. Press `Create pull request`.
 
 Your pull request should now be up for review by the repo maintainers, who will hopefully merge it or provide feedback soon.
