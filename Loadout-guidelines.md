@@ -39,6 +39,8 @@ items[] = {
 do
 ```hpp
 items[] = {MEDICAL_R};
+
+**NOTE:** Following macros are available: MEDICAL_R, MEDICAL_CLS and MEDICAL_M
 ```
 
 ## Contributing loadouts
