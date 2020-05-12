@@ -23,7 +23,7 @@
 9. In `Repository to clone` select `arc_misc` under your account name. Press `Clone the repo`. This will install your own repository of `arc_misc`
 10. On the left side in GitKraken, hover over `REMOTE` and press the `+` button that appears. Under `GitHub Repo` select `ARCOMM/arc_misc`. Under name enter `upstream`. Press `Add Remote`.
 11. Open command prompt as administrator.
-12. Enter `mklink /J "P:\x\arc_misc" "path to arc_misc directory generated in stage 9"
+12. Enter `mklink /J "P:\x\arc_misc" "path to arc_misc directory generated in stage 9"`
 
 ## Compiling the repository
 1. Open command prompt
