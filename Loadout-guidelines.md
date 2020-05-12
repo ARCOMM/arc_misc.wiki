@@ -37,7 +37,7 @@ do
 ```hpp
 items[] = {MEDICAL_R};
 ```
-**NOTE:** Following macros are available: MEDICAL_R, MEDICAL_CLS and MEDICAL_M
+**NOTE:** Following macros are available: MEDICAL_R, MEDICAL_CLS, MTR_GEAR, FAC_GEAR and MEDICAL_M
 
 ## Contributing loadouts
 * Loadout contributions should use the macros listed above as much as possible.
