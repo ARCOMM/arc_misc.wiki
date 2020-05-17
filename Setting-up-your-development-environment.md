@@ -28,6 +28,7 @@
 ## Compiling the repository
 1. Open command prompt
 2. Enter `pboproject`
+3. Press Setup, remove `*.hpp` from `Exclude From Pbo`. Press OK.
 3. In `Mod Folder Output...` enter directory to output to, for example `P:\built\@ARC_Misc`
 4. In `Source Folder...` enter `P:\x\arc_misc`
 5. Press `Crunch`
