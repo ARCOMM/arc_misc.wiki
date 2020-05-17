@@ -29,8 +29,8 @@
 1. Open command prompt
 2. Enter `pboproject`
 3. Press Setup, remove `*.hpp` from `Exclude From Pbo`. Press OK.
-3. In `Mod Folder Output...` enter directory to output to, for example `P:\built\@ARC_Misc`
-4. In `Source Folder...` enter `P:\x\arc_misc`
-5. Press `Crunch`
-6. Packed PBO files should now be present in the directory mentioned in Stage 3. If not, press `View Output(s)` to view errors.
-7. You can now run this directory as a mod by adding `-mod=P:\built\@ARC_Misc`. Make sure to disable the version otherwise provided by the modpack to avoid duplicates.
+4. In `Mod Folder Output...` enter directory to output to, for example `P:\built\@ARC_Misc`
+5. In `Source Folder...` enter `P:\x\arc_misc`
+6. Press `Crunch`
+7. Packed PBO files should now be present in the directory mentioned in Stage 3. If not, press `View Output(s)` to view errors.
+8. You can now run this directory as a mod by adding `-mod=P:\built\@ARC_Misc`. Make sure to disable the version otherwise provided by the modpack to avoid duplicates.
