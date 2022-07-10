@@ -4,4 +4,4 @@ Welcome to the arc_misc wiki!
 * [[Home]]
 * [[Contribution Guidelines]]
 * [[Loadout Guidelines]]
-* [[Setting up your development environment]]
+* [[Setting up your development environment (PBOProject)]]
